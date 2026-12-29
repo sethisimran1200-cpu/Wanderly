@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderly | Travel Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="logo">Wanderly<span>.</span></a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#packages">Packages</a>
+            <a href="#booking">Book Now</a>
+            <a href="#mybookings">My Bookings</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">EXPLORE THE WORLD</p>
+        <h1>Your Journey<br>Begins Here.</h1>
+        <p>Discover beautiful destinations and create unforgettable memories.</p>
+        <a href="#destinations" class="btn">Explore Destinations</a>
+    </div>
+</section>
+
+<section class="section" id="destinations">
+    <div class="section-heading">
+        <p class="tagline">EXPLORE PLACES</p>
+        <h2>Popular Destinations</h2>
+        <p>Find your next favourite travel destination.</p>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="searchInput"
+               placeholder="Search destinations...">
+        <button onclick="searchDestinations()">Search</button>
+    </div>
+
+    <div class="destination-grid" id="destinationGrid">
+
+        <div class="destination-card" data-name="Bali">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700" alt="Bali">
+            <div class="card-content">
+                <h3>Bali, Indonesia</h3>
+                <p>Beautiful beaches and tropical escapes.</p>
+                <h4>₹25,000 / person</h4>
+                <button onclick="selectDestination('Bali, Indonesia')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card" data-name="Paris">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=700" alt="Paris">
+            <div class="card-content">
+                <h3>Paris, France</h3>
+                <p>Experience the magic of the city of love.</p>
+                <h4>₹65,000 / person</h4>
+                <button onclick="selectDestination('Paris, France')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card" data-name="Maldives">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=700" alt="Maldives">
+            <div class="card-content">
+                <h3>Maldives</h3>
+                <p>Relax in crystal-clear blue waters.</p>
+                <h4>₹40,000 / person</h4>
+                <button onclick="selectDestination('Maldives')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card" data-name="Switzerland">
+            <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=700" alt="Switzerland">
+            <div class="card-content">
+                <h3>Switzerland</h3>
+                <p>Discover stunning mountains and valleys.</p>
+                <h4>₹80,000 / person</h4>
+                <button onclick="selectDestination('Switzerland')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card" data-name="Dubai">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=700" alt="Dubai">
+            <div class="card-content">
+                <h3>Dubai, UAE</h3>
+                <p>Enjoy luxury, shopping and adventure.</p>
+                <h4>₹35,000 / person</h4>
+                <button onclick="selectDestination('Dubai, UAE')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="destination-card" data-name="Goa">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=700" alt="Goa">
+            <div class="card-content">
+                <h3>Goa, India</h3>
+                <p>Enjoy beaches, sunsets and local culture.</p>
+                <h4>₹12,000 / person</h4>
+                <button onclick="selectDestination('Goa, India')">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+    <p id="noResults" hidden>No destinations found. Try another search.</p>
+</section>
+
+<section class="packages section" id="packages">
+    <div class="section-heading">
+        <p class="tagline">TRAVEL YOUR WAY</p>
+        <h2>Our Travel Packages</h2>
+    </div>
+
+    <div class="package-grid">
+        <div class="package-card">
+            <h3>Weekend Getaway</h3>
+            <p>Perfect for a short and refreshing trip.</p>
+            <h2>₹8,999</h2>
+            <p>2 Days / 1 Night</p>
+            <a href="#booking" class="btn">Choose Package</a>
+        </div>
+
+        <div class="package-card featured">
+            <h3>Adventure Explorer</h3>
+            <p>For travellers who love exciting experiences.</p>
+            <h2>₹19,999</h2>
+            <p>5 Days / 4 Nights</p>
+            <a href="#booking" class="btn">Choose Package</a>
+        </div>
+
+        <div class="package-card">
+            <h3>Luxury Escape</h3>
+            <p>Enjoy a comfortable premium holiday.</p>
+            <h2>₹39,999</h2>
+            <p>7 Days / 6 Nights</p>
+            <a href="#booking" class="btn">Choose Package</a>
+        </div>
+    </div>
+</section>
+
+<section class="booking-section section" id="booking">
+    <div class="section-heading">
+        <p class="tagline">START YOUR ADVENTURE</p>
+        <h2>Book Your Trip</h2>
+        <p>Fill in your details to reserve your travel experience.</p>
+    </div>
+
+    <form id="bookingForm">
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label>Select Destination</label>
+        <select id="destination" required>
+            <option value="">Choose a destination</option>
+            <option>Bali, Indonesia</option>
+            <option>Paris, France</option>
+            <option>Maldives</option>
+            <option>Switzerland</option>
+            <option>Dubai, UAE</option>
+            <option>Goa, India</option>
+        </select>
+
+        <label>Travel Date</label>
+        <input type="date" id="travelDate" required>
+
+        <label>Number of Travellers</label>
+        <input type="number" id="travellers" min="1" max="20" value="1" required>
+
+        <button type="submit" class="submit-btn">Confirm Booking</button>
+        <p id="bookingMessage" role="status"></p>
+    </form>
+</section>
+
+<section class="section" id="mybookings">
+    <div class="section-heading">
+        <p class="tagline">YOUR TRAVEL PLANS</p>
+        <h2>My Bookings</h2>
+    </div>
+    <div id="bookingsList" class="bookings-list">
+        <p>No bookings yet. Book your first trip!</p>
+    </div>
+</section>
+
+<footer>
+    <h2>Wanderly<span>.</span></h2>
+    <p>Making every journey memorable.</p>
+    <p>© 2026 Wanderly. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
