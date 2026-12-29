@@ -1,4 +1,4 @@
-# 🌍 Wanderly – Travel Booking System
+# Wanderly – Travel Booking System
 
 Hey! Welcome to **Wanderly**.
 
@@ -6,7 +6,7 @@ Wanderly is a travel booking website I'm building as a personal project while le
 
 This project is also a way for me to practise my coding skills, experiment with new ideas and learn by building something on my own.
 
-## ✨ What I'm Planning to Build
+## What I'm Planning to Build
 
 - Explore different travel destinations.
 - Search for places to visit.
@@ -15,7 +15,7 @@ This project is also a way for me to practise my coding skills, experiment with 
 - View and manage bookings.
 - Create a clean and user-friendly experience.
 
-## 💻 Technologies I'm Using
+##  Technologies I'm Using-
 
 - HTML – To build the structure.
 - CSS – To design and style the website.
@@ -33,7 +33,7 @@ Wanderly/
 └── README.md
 ```
 
-## 🚀 Running the Project
+## Running the Project
 
 Want to check it out?
 
@@ -41,7 +41,7 @@ Want to check it out?
 2. Open the folder in VS Code.
 3. Open `index.html` using Live Server.
 
-## 🌱 What's Next?
+## What's Next?
 
 I'm still working on this project, so there's a lot more to come!
 
@@ -53,10 +53,10 @@ Some things I plan to explore and add along the way:
 - Booking management.
 - An admin dashboard.
 
-## 👩‍💻 About Me
+## About Me-
 
 I'm a CSE student exploring web development and trying to get better by building projects instead of just learning theory.
 
 **Wanderly is one of my steps towards that journey!**
 
-More updates coming soon. ✨
+More updates coming soon.
